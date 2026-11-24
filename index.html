@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anantaphat Boonsri — Portfolio</title>
+<meta name="description" content="Portfolio of Anantaphat Boonsri, CEDT student at Chulalongkorn University, looking for a software engineering internship.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --surface: #ffffff;
+    --ink: #1a1a1a;
+    --muted: #5d5d5d;
+    --line: #e6e3dc;
+    --accent: #1f5eff;
+    --accent-soft: #eaf0ff;
+    --chip: #f2f0ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121212; --surface: #1b1b1b; --ink: #ececec; --muted: #a3a3a3;
+      --line: #2e2e2e; --accent: #7aa2ff; --accent-soft: #1d2640; --chip: #262626;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 "Inter", "IBM Plex Sans Thai", system-ui, sans-serif;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 56px 16px 72px; }
+  header h1 { font-size: 40px; line-height: 1.1; margin: 0 0 6px; letter-spacing: -0.02em; }
+  header .th { color: var(--muted); font-size: 17px; margin: 0 0 14px; }
+  header .role { font-size: 18px; margin: 0 0 18px; }
+  header .role b { font-weight: 600; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .links a {
+    color: var(--accent); text-decoration: none; border: 1px solid var(--line);
+    padding: 6px 12px; border-radius: 8px; font-size: 14px; background: var(--surface);
+  }
+  .links a:hover { border-color: var(--accent); }
+  section { margin-top: 48px; }
+  h2 {
+    font-size: 13px; text-transform: uppercase; letter-spacing: 0.12em;
+    color: var(--muted); margin: 0 0 16px; font-weight: 600;
+  }
+  p { margin: 0 0 12px; }
+  .project {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    padding: 24px; margin-bottom: 18px; break-inside: avoid;
+  }
+  .project h3 { margin: 0 0 4px; font-size: 21px; }
+  .project .tag { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
+  .project ul { margin: 0 0 14px; padding-left: 20px; }
+  .project li { margin-bottom: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    font: 500 12.5px/1 "JetBrains Mono", monospace; background: var(--chip);
+    padding: 6px 9px; border-radius: 6px;
+  }
+  .note { font-size: 13.5px; color: var(--muted); margin-top: 12px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .box {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px;
+  }
+  .box h4 { margin: 0 0 8px; font-size: 15px; }
+  .box ul { margin: 0; padding-left: 18px; font-size: 14.5px; }
+  .callout {
+    background: var(--accent-soft); border-radius: 12px; padding: 18px 20px; font-size: 15px;
+  }
+  footer { margin-top: 56px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 620px) {
+    .wrap { padding-top: 36px; }
+    header h1 { font-size: 32px; }
+    .grid { grid-template-columns: 1fr; }
+    .project { padding: 18px; }
+  }
+  @media print {
+    :root { --bg: #fff; --surface: #fff; --ink: #111; --muted: #555; --line: #ddd;
+            --accent: #1f5eff; --accent-soft: #eef3ff; --chip: #f1f1f1; }
+    @page { size: A4; margin: 14mm 14mm; }
+    body { font-size: 12.5px; }
+    .wrap { max-width: none; padding: 0; }
+    header h1 { font-size: 28px; }
+    header .th, header .role { font-size: 14px; }
+    section { margin-top: 22px; }
+    .project { padding: 14px 16px; margin-bottom: 10px; }
+    .project h3 { font-size: 16px; }
+    .project .tag { margin-bottom: 8px; }
+    .links a { padding: 3px 8px; font-size: 12px; }
+    .links a::after { content: " (" attr(data-print) ")"; color: #555; }
+    footer { margin-top: 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Anantaphat Boonsri</h1>
+  <p class="th">อานันทพัฒน์ บุญศรี</p>
+  <p class="role"><b>Year 1, Computer Engineering &amp; Digital Technology (CEDT)</b>, Chulalongkorn University.<br>
+  Looking for a <b>software engineering internship</b> — software engineering, ideally in a startup or product team.</p>
+  <div class="links">
+    <a href="https://github.com/anantaphatbs-jpg" data-print="github.com/anantaphatbs-jpg">GitHub</a>
+    <a href="https://anantaphatbs-jpg.github.io/" data-print="anantaphatbs-jpg.github.io">Portfolio site</a>
+  </div>
+</header>
+
+<section>
+  <h2>About</h2>
+  <p>I build small tools for problems I actually have, then use them every day. I build them <b>with an AI coding agent (Claude Code)</b>: it writes most of the code, and my job is everything around it — deciding what the tool should do, writing the spec, testing it against real use, catching what is wrong, and asking it to explain until I understand how each part works.</p>
+  <p>I am in my first year, so I am still building my programming fundamentals. An internship is where I want to learn how real engineering teams build, test, and ship software.</p>
+</section>
+
+<section>
+  <h2>Projects</h2>
+
+  <article class="project">
+    <h3>Budget Tracker</h3>
+    <p class="tag">Personal expense-tracking web app · Python / Flask · since Jul 2026 · in daily use</p>
+    <p><b>Problem.</b> I did not know where my money went, and logging expenses in a normal app took too many taps, so I stopped doing it.</p>
+    <p><b>What I decided:</b></p>
+    <ul>
+      <li>Logging must take one line in Thai, like <code>สั่งข้าว 79</code>; the app splits out the amount, item, and date by itself.</li>
+      <li>No income field on purpose: my daily budget comes from fixed costs, not from how much I earned that month.</li>
+      <li>When the app does not know a word, it asks me once which category it belongs to and remembers the answer.</li>
+      <li>Several people can use one install: each person gets their own PIN and their own data, with no way to see each other's.</li>
+    </ul>
+    <p><b>How it was built.</b> Claude Code wrote the code from my instructions. I use it on my own spending every day, and bugs found that way went back as fixes (for example, a shirt was filed as a boat ride because two Thai words differ by one letter). I also asked it to run a security review, which led to login rate limiting and safer redirects.</p>
+    <div class="chips">
+      <span class="chip">Python</span><span class="chip">Flask</span><span class="chip">JSON files</span>
+      <span class="chip">HTML/CSS/JS</span><span class="chip">pytest</span><span class="chip">Claude Code</span>
+    </div>
+  </article>
+
+  <article class="project">
+    <h3>30 Every Day</h3>
+    <p class="tag">Daily saving-streak chat bot · TypeScript / Cloudflare Workers · since Sep 2026</p>
+    <p><b>Problem.</b> I wanted a saving habit that I could not quietly skip.</p>
+    <p><b>What I decided:</b></p>
+    <ul>
+      <li>Transfer exactly 30 THB every day and send the bank slip to a LINE bot. The bot only checks and counts; it never touches money.</li>
+      <li>A slip counts only if the amount, date, and receiving account match, and the same slip cannot be reused.</li>
+      <li>Miss one day and the streak goes back to zero, with no make-up days. But if the bot itself breaks, the day is held instead of punished.</li>
+      <li>Reminders get fewer as the streak gets longer, so the bot nags a new habit more than an old one.</li>
+    </ul>
+    <p><b>How it was built.</b> I wrote these rules as a spec document first, then had Claude Code build it as a serverless bot with unit tests. Running it on Cloudflare's free tier means it costs nothing to keep alive.</p>
+    <div class="chips">
+      <span class="chip">TypeScript</span><span class="chip">Cloudflare Workers</span><span class="chip">D1 database</span>
+      <span class="chip">LINE Messaging API</span><span class="chip">Vitest</span><span class="chip">Claude Code</span>
+    </div>
+  </article>
+
+  <p class="note">Both repositories are private because they hold personal financial data. Happy to give a live demo and walk through the code.</p>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="box">
+      <h4>Used in my projects</h4>
+      <ul>
+        <li>Python, Flask</li>
+        <li>TypeScript</li>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Cloudflare Workers, LINE bot API</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h4>How I work</h4>
+      <ul>
+        <li>Directing AI coding agents (Claude Code)</li>
+        <li>Writing specs before building</li>
+        <li>Testing with real daily use</li>
+        <li>Git &amp; GitHub</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Interests</h2>
+  <div class="callout">Software engineering · Software development · Startups · AI</div>
+</section>
+
+<section>
+  <h2>Activities</h2>
+  <ul>
+    <li>Attended: NTT DATA Digital Innovation Challenge 2026; CEDT × SolveServe Startup Grant Launchpad; AI in Retail; Future Ready — Digital, AI, Cybersecurity &amp; Career Readiness (2026)</li>
+    <li>Academic badge: passed Digital Computer Logic, semester 1/2026</li>
+  </ul>
+</section>
+
+<footer>Last updated November 2026.</footer>
+</div>
+</body>
+</html>
