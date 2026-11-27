@@ -80,11 +80,14 @@
     :root { --bg: #fff; --surface: #fff; --ink: #111; --muted: #555; --line: #ddd;
             --accent: #1f5eff; --accent-soft: #eef3ff; --chip: #f1f1f1; }
     @page { size: A4; margin: 14mm 14mm; }
-    body { font-size: 12.5px; }
+    body { font-size: 11.5px; line-height: 1.45; }
+    h2 { break-after: avoid; margin-bottom: 10px; }
+    section:last-of-type { break-inside: avoid; }
+    .project ul { margin-bottom: 8px; } .project li { margin-bottom: 3px; } p { margin-bottom: 8px; }
     .wrap { max-width: none; padding: 0; }
     header h1 { font-size: 28px; }
     header .th, header .role { font-size: 14px; }
-    section { margin-top: 22px; }
+    section { margin-top: 16px; }
     .project { padding: 14px 16px; margin-bottom: 10px; }
     .project h3 { font-size: 16px; }
     .project .tag { margin-bottom: 8px; }
