@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anantaphat Boonsri — Portfolio</title>
-<meta name="description" content="Portfolio of Anantaphat Boonsri, CEDT student at Chulalongkorn University, looking for a software engineering internship.">
+<meta name="description" content="Portfolio of Anantaphat Boonsri, CEDT student at Chulalongkorn University, looking for a software testing (QA) or software development internship.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -101,7 +101,7 @@
   <h1>Anantaphat Boonsri</h1>
   <p class="th">อานันทพัฒน์ บุญศรี</p>
   <p class="role"><b>Year 1, Computer Engineering &amp; Digital Technology (CEDT)</b>, Chulalongkorn University.<br>
-  Looking for a <b>software engineering internship</b> — software engineering, ideally in a startup or product team.</p>
+  Looking for a <b>software testing (QA) or software development internship</b>, ideally in a startup or product team.</p>
   <div class="links">
     <a href="https://github.com/anantaphatbs-jpg" data-print="github.com/anantaphatbs-jpg">GitHub</a>
     <a href="https://anantaphatbs-jpg.github.io/" data-print="anantaphatbs-jpg.github.io">Portfolio site</a>
@@ -111,6 +111,7 @@
 <section>
   <h2>About</h2>
   <p>I build small tools for problems I actually have, then use them every day. I build them <b>with an AI coding agent (Claude Code)</b>: it writes most of the code, and my job is everything around it — deciding what the tool should do, writing the spec, testing it against real use, catching what is wrong, and asking it to explain until I understand how each part works.</p>
+  <p>The part I enjoy most is <b>finding what breaks</b>: thinking up the cases where a rule could go wrong, making sure each one has a test, and using the tool for real until the bugs show up.</p>
   <p>I am in my first year, so I am still building my programming fundamentals. An internship is where I want to learn how real engineering teams build, test, and ship software.</p>
 </section>
 
@@ -128,7 +129,7 @@
       <li>When the app does not know a word, it asks me once which category it belongs to and remembers the answer.</li>
       <li>Several people can use one install: each person gets their own PIN and their own data, with no way to see each other's.</li>
     </ul>
-    <p><b>How it was built.</b> Claude Code wrote the code from my instructions. I use it on my own spending every day, and bugs found that way went back as fixes (for example, a shirt was filed as a boat ride because two Thai words differ by one letter). I also asked it to run a security review, which led to login rate limiting and safer redirects.</p>
+    <p><b>How it was built.</b> Claude Code wrote the code from my instructions. I use it on my own spending every day, and bugs found that way went back as fixes (for example, a shirt was filed as a boat ride because two Thai words differ by one letter). I also asked it to run a security review, which led to login rate limiting and safer redirects. The project has <b>118 automated tests</b> (pytest).</p>
     <div class="chips">
       <span class="chip">Python</span><span class="chip">Flask</span><span class="chip">JSON files</span>
       <span class="chip">HTML/CSS/JS</span><span class="chip">pytest</span><span class="chip">Claude Code</span>
@@ -147,6 +148,7 @@
       <li>Reminders get fewer as the streak gets longer, so the bot nags a new habit more than an old one.</li>
     </ul>
     <p><b>How it was built.</b> I wrote these rules as a spec document first, then had Claude Code build it as a serverless bot with unit tests. Running it on Cloudflare's free tier means it costs nothing to keep alive.</p>
+    <p><b>Testing.</b> <b>65 unit tests</b> (Vitest) cover the cases I wrote into the spec: wrong amount, a slip dated in the future, the wrong receiving account, a reused slip, and the slip-checking service being down (the day is held, not failed).</p>
     <div class="chips">
       <span class="chip">TypeScript</span><span class="chip">Cloudflare Workers</span><span class="chip">D1 database</span>
       <span class="chip">LINE Messaging API</span><span class="chip">Vitest</span><span class="chip">Claude Code</span>
@@ -173,7 +175,8 @@
       <ul>
         <li>Directing AI coding agents (Claude Code)</li>
         <li>Writing specs before building</li>
-        <li>Testing with real daily use</li>
+        <li>Turning rules into test cases</li>
+        <li>Finding bugs through real daily use</li>
         <li>Git &amp; GitHub</li>
       </ul>
     </div>
@@ -182,7 +185,7 @@
 
 <section>
   <h2>Interests</h2>
-  <div class="callout">Software engineering · Software development · Startups · AI</div>
+  <div class="callout">Software testing &amp; QA · Software development · Startups · AI</div>
 </section>
 
 <section>
