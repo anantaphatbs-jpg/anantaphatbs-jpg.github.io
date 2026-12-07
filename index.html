@@ -95,6 +95,7 @@
     .links a::after { content: " (" attr(data-print) ")"; color: #555; }
     footer { margin-top: 20px; }
     .links a.pdf { display: none; }
+    .grid, .callout { break-inside: avoid; }
   }
 </style>
 </head>
@@ -160,7 +161,26 @@
     </div>
   </article>
 
-  <p class="note">Both repositories are private because they hold personal financial data. Happy to give a live demo and walk through the code.</p>
+  <article class="project">
+    <h3>Chess Review</h3>
+    <p class="tag">Chess game review web app · Python / Flask / Stockfish · since Nov 2026 · deployed online</p>
+    <p><b>Problem.</b> I wanted move-by-move reviews of my online chess games without paying for a premium subscription.</p>
+    <p><b>What I decided:</b></p>
+    <ul>
+      <li>Every move is checked by the Stockfish engine and labelled (Best, Inaccuracy, Mistake, Blunder…) with a short reason. Reasons come from fixed rules instead of an AI model, so the site costs nothing to run.</li>
+      <li>Games load from a chess.com username or a pasted game link, and the review works on both phone and desktop.</li>
+      <li>Puzzles come from the open lichess puzzle database and from my own past mistakes, with a rating that follows how I do.</li>
+      <li>Only openly licensed pieces and sounds are used; nothing is copied from commercial chess sites.</li>
+    </ul>
+    <p><b>How it was built.</b> Claude Code wrote the code from my instructions. I play on it after my own games and report what looks wrong: for example, the move explanation was cut off on my iPhone, and one note said a move wins a pawn when the opponent could take it straight back. Both were fixed.</p>
+    <p><b>Testing.</b> To check whether the move labels can be trusted, I compared them with a commercial review site's labels on 33 of my games. Tuning raised exact matches from about 57% to 61% on games not used for tuning, and about 94% of labels are within one step. The site also has 94 automated account checks and 189 puzzle checks.</p>
+    <div class="chips">
+      <span class="chip">Python</span><span class="chip">Flask</span><span class="chip">python-chess</span>
+      <span class="chip">Stockfish (WASM)</span><span class="chip">SQLite</span><span class="chip">JavaScript</span><span class="chip">Claude Code</span>
+    </div>
+  </article>
+
+  <p class="note">Budget Tracker and 30 Every Day are private because they hold personal financial data; Chess Review is online but invite-only. Happy to give a live demo and walk through the code.</p>
 </section>
 
 <section>
@@ -173,6 +193,7 @@
         <li>TypeScript</li>
         <li>HTML, CSS, JavaScript</li>
         <li>Cloudflare Workers, LINE bot API</li>
+        <li>SQLite, Stockfish engine</li>
       </ul>
     </div>
     <div class="box">
@@ -201,7 +222,7 @@
   </ul>
 </section>
 
-<footer>Last updated November 2026.</footer>
+<footer>Last updated December 2026.</footer>
 </div>
 </body>
 </html>
