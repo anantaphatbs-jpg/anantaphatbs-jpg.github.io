@@ -143,25 +143,6 @@
   </article>
 
   <article class="project">
-    <h3>30 Every Day</h3>
-    <p class="tag">Daily saving-streak chat bot · TypeScript / Cloudflare Workers · since Sep 2026</p>
-    <p><b>Problem.</b> I wanted a saving habit that I could not quietly skip.</p>
-    <p><b>What I decided:</b></p>
-    <ul>
-      <li>Transfer exactly 30 THB every day and send the bank slip to a LINE bot. The bot only checks and counts; it never touches money.</li>
-      <li>A slip counts only if the amount, date, and receiving account match, and the same slip cannot be reused.</li>
-      <li>Miss one day and the streak goes back to zero, with no make-up days. But if the bot itself breaks, the day is held instead of punished.</li>
-      <li>Reminders get fewer as the streak gets longer, so the bot nags a new habit more than an old one.</li>
-    </ul>
-    <p><b>How it was built.</b> I wrote these rules as a spec document first, then had Claude Code build it as a serverless bot with unit tests. Running it on Cloudflare's free tier means it costs nothing to keep alive.</p>
-    <p><b>Testing.</b> <b>65 unit tests</b> (Vitest) cover the cases I wrote into the spec: wrong amount, a slip dated in the future, the wrong receiving account, a reused slip, and the slip-checking service being down (the day is held, not failed).</p>
-    <div class="chips">
-      <span class="chip">TypeScript</span><span class="chip">Cloudflare Workers</span><span class="chip">D1 database</span>
-      <span class="chip">LINE Messaging API</span><span class="chip">Vitest</span><span class="chip">Claude Code</span>
-    </div>
-  </article>
-
-  <article class="project">
     <h3>Chess Review</h3>
     <p class="tag">Chess game review web app · Python / Flask / Stockfish · since Nov 2026 · live online</p>
     <p><b>Problem.</b> I wanted move-by-move reviews of my chess games without paying for chess.com Premium.</p>
@@ -178,6 +159,25 @@
     <div class="chips">
       <span class="chip">Python</span><span class="chip">Flask</span><span class="chip">python-chess</span>
       <span class="chip">Stockfish (WASM)</span><span class="chip">SQLite</span><span class="chip">JavaScript</span><span class="chip">Claude Code</span>
+    </div>
+  </article>
+
+  <article class="project">
+    <h3>30 Every Day</h3>
+    <p class="tag">Daily saving-streak chat bot · TypeScript / Cloudflare Workers · since Sep 2026</p>
+    <p><b>Problem.</b> I wanted a saving habit that I could not quietly skip.</p>
+    <p><b>What I decided:</b></p>
+    <ul>
+      <li>Transfer exactly 30 THB every day and send the bank slip to a LINE bot. The bot only checks and counts; it never touches money.</li>
+      <li>A slip counts only if the amount, date, and receiving account match, and the same slip cannot be reused.</li>
+      <li>Miss one day and the streak goes back to zero, with no make-up days. But if the bot itself breaks, the day is held instead of punished.</li>
+      <li>Reminders get fewer as the streak gets longer, so the bot nags a new habit more than an old one.</li>
+    </ul>
+    <p><b>How it was built.</b> I wrote these rules as a spec document first, then had Claude Code build it as a serverless bot with unit tests. Running it on Cloudflare's free tier means it costs nothing to keep alive.</p>
+    <p><b>Testing.</b> <b>65 unit tests</b> (Vitest) cover the cases I wrote into the spec: wrong amount, a slip dated in the future, the wrong receiving account, a reused slip, and the slip-checking service being down (the day is held, not failed).</p>
+    <div class="chips">
+      <span class="chip">TypeScript</span><span class="chip">Cloudflare Workers</span><span class="chip">D1 database</span>
+      <span class="chip">LINE Messaging API</span><span class="chip">Vitest</span><span class="chip">Claude Code</span>
     </div>
   </article>
 
