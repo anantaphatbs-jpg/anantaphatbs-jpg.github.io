@@ -163,17 +163,18 @@
 
   <article class="project">
     <h3>Chess Review</h3>
-    <p class="tag">Chess game review web app · Python / Flask / Stockfish · since Nov 2026 · deployed online</p>
-    <p><b>Problem.</b> I wanted move-by-move reviews of my online chess games without paying for a premium subscription.</p>
+    <p class="tag">Chess game review web app · Python / Flask / Stockfish · since Nov 2026 · live online</p>
+    <p><b>Problem.</b> I wanted move-by-move reviews of my chess games without paying for chess.com Premium.</p>
     <p><b>What I decided:</b></p>
     <ul>
-      <li>Every move is checked by the Stockfish engine and labelled (Best, Inaccuracy, Mistake, Blunder…) with a short reason. Reasons come from fixed rules instead of an AI model, so the site costs nothing to run.</li>
-      <li>Games load from a chess.com username or a pasted game link, and the review works on both phone and desktop.</li>
-      <li>Puzzles come from the open lichess puzzle database and from my own past mistakes, with a rating that follows how I do.</li>
+      <li>Every move is checked by the Stockfish engine and labelled (Brilliant to Blunder, Book, Miss) with accuracy, an evaluation graph and a short reason written by fixed rules, not an AI model.</li>
+      <li>The engine runs in the browser (WebAssembly), so a free server is enough.</li>
+      <li>Games load from a chess.com username, a chess.com / lichess link or pasted PGN. Accounts use invite codes, and the layout works on phone and desktop.</li>
+      <li>Puzzles come from 28,900 open lichess puzzles and from my own past mistakes, with a rating that follows how I do.</li>
       <li>Only openly licensed pieces and sounds are used; nothing is copied from commercial chess sites.</li>
     </ul>
     <p><b>How it was built.</b> Claude Code wrote the code from my instructions. I play on it after my own games and report what looks wrong: for example, the move explanation was cut off on my iPhone, and one note said a move wins a pawn when the opponent could take it straight back. Both were fixed.</p>
-    <p><b>Testing.</b> To check whether the move labels can be trusted, I compared them with a commercial review site's labels on 33 of my games. Tuning raised exact matches from about 57% to 61% on games not used for tuning, and about 94% of labels are within one step. The site also has 94 automated account checks and 189 puzzle checks.</p>
+    <p><b>Testing.</b> To see whether the scores can be trusted, I compared them with chess.com's own reviews of 33 of my games (about 2,000 moves). After tuning, on games not used for tuning, accuracy error fell from 16.1 to 2.7 points, rating error from 635 to 187, and exact move-label agreement rose from 56% to 62% (94% within one category). (One account's games, not a wide study.) Automated checks: 189 puzzle, 94 account and 700+ review-migration assertions.</p>
     <div class="chips">
       <span class="chip">Python</span><span class="chip">Flask</span><span class="chip">python-chess</span>
       <span class="chip">Stockfish (WASM)</span><span class="chip">SQLite</span><span class="chip">JavaScript</span><span class="chip">Claude Code</span>
